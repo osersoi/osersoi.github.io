@@ -107,6 +107,6 @@ jobs:
           path: ./_site
 
       - name: Check internal links
-        uses: untitaker/hyperlink@0.2.0
+        uses: untitaker/hyperlink@0.3.2
         with:
           args: ./_site --check-anchors
